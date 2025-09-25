@@ -1,0 +1,105 @@
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 15px;
+    column-gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: start;
+
+}
+
+.responsive {
+    width: 100%;
+    max-width: 400px;
+    object-fit: cover;
+    border: 5px ridge rgb(168, 168, 168);
+    border-radius: 50%;
+}
+
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image:
+        linear-gradient(rgb(151, 151, 151, 0.9), rgb(136, 136, 136, 0.9), rgb(75, 75, 75, 0.9)),
+        url('../assets/bg2.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+}
+
+.padding {
+    padding-left: 20px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+nav {
+    background-color: rgb(168, 168, 168);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+}
+
+nav a {
+    color: black;
+    text-align: center;
+}
+
+li {
+    display: inline;
+}
+
+.color {
+    background-color: gray;
+}
+
+footer {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.left {
+    text-align: left !important;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.font2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+}
+
+.note {
+    font-size: 15px;
+}
+
+.head {
+    font-size: larger;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 18px;
+    padding-left: 8%;
+    padding-right: 8%;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(7px);
+    z-index: 1000;
+    padding: 10px 0;
+    text-align: center;
+}
+
+main {
+    margin-top: 120px;
+}
